@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 {"rewrites":[{"source":"/(.*)","destination":"/api"}]}
+=======
+{"rewrites":[{"source":"/(.*)","destination":"/index.html"}]}
+>>>>>>> f2771495184a7111e52f74ce1db2a72a71348ca3
